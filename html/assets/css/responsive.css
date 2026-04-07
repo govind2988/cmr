@@ -1,0 +1,49 @@
+@media (max-width: 1200px){
+  .bg-whatsapp{
+    background: #fff;
+    color: #128c7e;
+  }
+
+  .bg-whatsapp:hover, .bg-whatsapp:focus{
+    background: #fff;
+    color: #128c7e;
+  }
+  
+
+  .bg-whatsapp i{
+    font-size: 30px;
+  }
+
+}
+
+
+@media (max-width: 992px){
+
+.hero-slider-container .swiper-slide::before{
+  position: absolute;
+  content: "";
+  background: rgba(0, 0, 0, 0.5);
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 99;
+}
+
+.slide-animation{
+  z-index: 99;
+}
+
+.slide-animation .text-heading-color{
+  color: #fff;
+}
+
+.slide-animation .text-primary-color{
+  color: #fff;
+}
+.slide-animation p{
+  color: #fff;
+}
+
+
+}
